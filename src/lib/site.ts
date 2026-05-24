@@ -4,6 +4,8 @@ export const site = {
   email: 'lisandroseia11@gmail.com',
   github: 'https://github.com/lisandroseia',
   linkedin: 'https://www.linkedin.com/in/lisandroseia/',
+  calendarUrl: 'https://calendar.app.google/x9iykbfvEvvb9afm8',
+  url: 'https://lisandro-seia.vercel.app',
   description:
     'Full-stack engineer building enterprise SaaS, AI-powered workflows, and real-time systems with TypeScript, React, and cloud infrastructure.',
 } as const
