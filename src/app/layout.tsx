@@ -6,6 +6,14 @@ import '@/styles/tailwind.css'
 
 const defaultTitle = `${site.name} - Full-Stack Software Engineer`
 
+const ogImage = {
+  url: '/og-image.png',
+  width: 1200,
+  height: 630,
+  alt: defaultTitle,
+  type: 'image/png',
+}
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
@@ -20,11 +28,13 @@ export const metadata: Metadata = {
     siteName: site.name,
     title: defaultTitle,
     description: site.description,
+    images: [ogImage],
   },
   twitter: {
     card: 'summary_large_image',
     title: defaultTitle,
     description: site.description,
+    images: [ogImage.url],
   },
   icons: {
     icon: [{ url: '/icon.svg', type: 'image/svg+xml' }],
